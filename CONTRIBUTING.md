@@ -615,7 +615,7 @@ rendered-preview results and live interaction checks separate. Follow
 
 [.github/](.github) follows HocusFocus's workflow set: Swift tests, Markdown and
 justfile lint, Conventional Commits, dependency review/updates, pull request
-labels, first-interaction greetings, stale handling, and tagged releases.
+labels, stale handling, and tagged releases.
 [repos.json](.github/repos.json) describes the desired OpenSesame repository
 settings; [labeler.yml](.github/labeler.yml) maps this project's paths to labels.
 The branch-deletion config matches the sibling project too. These files do not
